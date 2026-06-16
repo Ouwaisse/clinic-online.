@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+env.bak/
+venv.bak/
+
+# Database files
+clinic_data.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups and scratches
+backups/
+scratch/
